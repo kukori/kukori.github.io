@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.attilav.lingotapnfc",
+      "sha256_cert_fingerprints": [
+        "06:2F:D4:4B:3F:97:69:7F:49:E8:F4:46:39:CD:D7:42:A5:6A:B7:3B:7A:F5:9A:A6:B4:60:0E:EC:AB:55:E5:FA"
+      ]
+    }
+  }
+]

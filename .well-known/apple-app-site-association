@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F53U976835.com.attilav.lingotapnfc"],
+        "components": [
+          { "/": "/lingotapnfc/t/*", "comment": "LingoTap NFC cards" }
+        ]
+      }
+    ]
+  }
+}
